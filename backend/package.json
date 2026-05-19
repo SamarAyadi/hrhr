@@ -1,0 +1,33 @@
+{
+  "name": "hr-app-backend",
+  "version": "1.0.0",
+  "description": "Employee-first HR short-video hiring platform REST API",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "NODE_ENV=development nodemon src/index.js",
+    "start": "NODE_ENV=production node src/index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.10.0",
+    "cors": "^2",
+    "dotenv": "^16",
+    "express": "^5",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.5.1",
+    "helmet": "^8.1.0",
+    "joi": "^17",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8",
+    "morgan": "^1",
+    "multer": "^2.1.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

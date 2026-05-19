@@ -1,0 +1,7 @@
+{
+  "watch": ["src"],
+  "ext": "js,json",
+  "ignore": ["node_modules", "src/**/*.test.js"],
+  "restartable": "rs",
+  "delay": 200
+}

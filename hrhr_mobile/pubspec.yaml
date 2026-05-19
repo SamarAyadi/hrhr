@@ -1,0 +1,83 @@
+name: hrhr_mobile
+description: HRHR — Employee-first short-video hiring platform.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Navigation
+  go_router: ^14.6.3
+
+  # Networking
+  dio: ^5.7.0
+
+  # Responsive layout
+  flutter_screenutil: ^5.9.3
+
+  # Typography
+  google_fonts: ^6.2.1
+
+  # SVG support
+  flutter_svg: ^2.0.10+1
+
+  # Local storage
+  shared_preferences: ^2.3.3
+
+  # Video playback
+  video_player: ^2.9.2
+
+  # Visibility-based autoplay
+  visibility_detector: ^0.4.0+2
+
+  # Cached image loading (thumbnails)
+  cached_network_image: ^3.4.1
+
+  # File path utilities (used in multipart upload datasource)
+  path: ^1.9.0
+
+  # Phase 8: Create / Upload WorkShot
+  image_picker: ^1.1.2
+  file_picker: ^8.1.2
+  video_thumbnail: ^0.5.3
+  percent_indicator: ^4.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  # Phase 15: Generates native splash screen assets for Android + iOS.
+  flutter_native_splash: ^2.4.4
+
+# ── Phase 15: Native splash configuration ─────────────────────────────────────
+# Run `dart run flutter_native_splash:create` inside hrhr_mobile/ after changes.
+flutter_native_splash:
+  color: "#EEEBF6"
+  image: assets/images/hrhr_logo.jpg
+  color_dark: "#0D1117"
+  image_dark: assets/images/hrhr_logo.jpg
+  android_12:
+    image: assets/images/hrhr_logo.jpg
+    color: "#EEEBF6"
+    icon_background_color: "#EEEBF6"
+    image_dark: assets/images/hrhr_logo.jpg
+    color_dark: "#0D1117"
+    icon_background_color_dark: "#0D1117"
+  web: false
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+
+  fonts: []
